@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="colors">
+        <item>#ff368bcf</item>
+        <item>#ffca3668</item>
+        <item>#ff678b3b</item>
+        <item>#ffd57726</item>
+        <item>#ff5b6adc</item>
+        <item>#ffb15ccc</item>
+        <item>#ff367f7a</item>
+        <item>#ffd9a426</item>
+        <item>#ffd26589</item>
+        <item>#ff1e9998</item>
+        <item>#ffc14138</item>
+        <item>#ff1a814f</item>
+        <item>#ff6a49a4</item>
+    </array>
+    <string-array name="xposed_scope">
+        <item>android</item>
+    </string-array>
+</resources>
