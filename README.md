@@ -31,6 +31,10 @@ gradle assembleDebug
 
 A rooted device with the LSPosed/Xposed framework is required; enable the module with scope set to `android` (system process).
 
+### Copyright and license
+
+This is a decompilation of a **proprietary** application; it is not released under an open-source license and grants no license to the original software. All copyright belongs to the original developer. See [DISCLAIMER.md](DISCLAIMER.md) for the permitted use and restrictions.
+
 ---
 
 ## 简体中文
@@ -58,6 +62,10 @@ gradle assembleDebug
 
 需要已 Root 并安装 LSPosed/Xposed 框架的设备；启用模块并将作用域设为 `android`（系统进程）。
 
+### 版权与许可
+
+这是**专有软件**的反编译产物，不以开源许可证发布，也不授予任何针对原始软件的许可，全部版权归原作者所有。许可用途与限制见 [DISCLAIMER.md](DISCLAIMER.md)。
+
 ---
 
 ## 繁體中文
@@ -84,3 +92,7 @@ gradle assembleDebug
 ```
 
 需要已 Root 並安裝 LSPosed/Xposed 框架的裝置；啟用模組並將作用域設為 `android`（系統處理程序）。
+
+### 著作權與授權
+
+這是**專屬軟體**的反編譯產物，不以開放原始碼授權釋出，也不授予任何針對原始軟體的授權，全部著作權歸原作者所有。許可用途與限制見 [DISCLAIMER.md](DISCLAIMER.md)。
